@@ -78,7 +78,7 @@ jobs:
       # Runs first: the action installs golangci-lint and adds it to PATH for
       # the later steps, and fmt-check below needs that binary.
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.15.0
 
